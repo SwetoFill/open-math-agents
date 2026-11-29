@@ -1,6 +1,12 @@
 import OMAReductions.R_WeierstrassCurve_Affine_Rat_weakBSD_R1_H3_R1_H2_R1
 import Mathlib.NumberTheory.ModularForms.QExpansion
 
+/-!
+# Additive twists of elliptic curve L-functions
+
+Separate weight-two modularity from the functional equation for cusp forms.
+-/
+
 -- Credit: @SwetoFill
 
 namespace OMA.R_WeierstrassCurve_Affine_Rat_weakBSD_R1_H3_R1_H2_R1_H2_R2
